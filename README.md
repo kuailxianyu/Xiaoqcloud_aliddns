@@ -3,6 +3,7 @@
 
 本API用于更新小Q云数据二级域名基于阿里云DNS解析的产品，支持A记录和AAAA记录的动态更新。
 请提交工单联系客服开通默认不开通
+aliddnsapp_demo.py 为Windows端DDNS客户端示例代码 可二次开发
 
 ## 接口地址
 
